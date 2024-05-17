@@ -1,7 +1,7 @@
 1. [Installation](#1-installation)
 2. [Compatibility](#2-compatibility)
 3. [What it does](#3-what-it-does)
-4. [Quick start](#4-quick-start)
+4. [Quick start](https://github.com/MTobisch/ngx-dynamic-hooks#4-quick-start)
 5. [Features](#5-features)
     * [5.1 Context & Dependency Injection](#51-context--dependency-injection)
     * [5.2 Inputs ](#52-inputs)

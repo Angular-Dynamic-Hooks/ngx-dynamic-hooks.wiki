@@ -1,1 +1,1 @@
-# This wiki is currently under contruction.
+Please visit the official documentation for usage instructions.

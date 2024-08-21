@@ -1,1 +1,1 @@
-Please visit the official documentation for usage instructions.
+Please visit the official [Angular Dynamic Hooks website](https://angular-dynamic-hooks.com/) for the full documentation.
